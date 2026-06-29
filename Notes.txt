@@ -1,0 +1,31 @@
+
+Lynis Security Audit Tool For Linux
+
+jnetai.com
+
+https://github.com/jamieduk/Lynis_Security_Audit/
+
+
+sudo chmod +x *.sh
+
+
+./setup.sh
+
+
+./start.sh
+
+
+# Manual Method
+
+sudo apt install -y lynis
+
+sudo lynis audit system
+
+
+# Inspired By
+https://youtu.be/fNNjHCuc-YY?si=NJC4TzwoqZ_C213C
+
+
+
+
+
